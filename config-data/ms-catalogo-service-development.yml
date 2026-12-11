@@ -1,5 +1,8 @@
+#server:
+ # port: 8081
 server:
-  port: 8081
+  port: ${PORT:8081}
+
 springdoc:
   api-docs:
     enabled: true
